@@ -1,4 +1,4 @@
-import type { PageObjectResponse } from "@notionhq/client/build/src/api-endpoints.js";
+import type { PageObjectResponse } from "@notionhq/client";
 
 type Properties = PageObjectResponse["properties"];
 type Property = Properties[string];
