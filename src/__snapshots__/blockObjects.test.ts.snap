@@ -436,6 +436,165 @@ exports[`blockObjects > callout > no option 4`] = `
 }
 `;
 
+exports[`blockObjects > callout > with icon object 1`] = `
+{
+  "callout": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "emoji": "🔥",
+    },
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "callout",
+}
+`;
+
+exports[`blockObjects > callout > with icon object 2`] = `
+{
+  "callout": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "custom_emoji": {
+        "id": "custom-emoji-id",
+      },
+    },
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "callout",
+}
+`;
+
+exports[`blockObjects > callout > with icon object 3`] = `
+{
+  "callout": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "external": {
+        "url": "https://example.com/icon.png",
+      },
+    },
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "callout",
+}
+`;
+
+exports[`blockObjects > callout > with icon object 4`] = `
+{
+  "callout": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "file_upload": {
+        "id": "file-upload-id",
+      },
+    },
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "callout",
+}
+`;
+
+exports[`blockObjects > callout > with icon object 5`] = `
+{
+  "callout": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "icon": {
+        "color": "blue",
+        "name": "pizza",
+      },
+    },
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "callout",
+}
+`;
+
 exports[`blockObjects > callout > with option 1`] = `
 {
   "callout": {

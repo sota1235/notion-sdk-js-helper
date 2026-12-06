@@ -1,6 +1,6 @@
 import type {
   ChildBlockObject,
-  Emoji,
+  Icon,
   Language,
   NotionBlock,
   TextColor,
@@ -119,7 +119,7 @@ export const heading4 = (
 // https://developers.notion.com/reference/block#callout-blocks
 export const callout = (
   text: TextForBlock,
-  icon: Emoji,
+  icon: Icon,
   options: {
     blockColor?: TextColor;
     children?: ChildBlockObject[];
@@ -128,9 +128,7 @@ export const callout = (
   type: "callout",
   callout: {
     rich_text: forRichText(text),
-    icon: {
-      emoji: icon,
-    },
+    icon: typeof icon === "string" ? { emoji: icon } : icon,
     color: options.blockColor ?? DEFAULT_COLOR,
     children: options.children ?? undefined,
   },
