@@ -1,5 +1,20 @@
 # Changelog
 
+## [v5.0.0](https://github.com/sota1235/notion-sdk-js-helper/compare/v4.0.9...v5.0.0) - 2026-12-06
+
+### Breaking Changes
+- Notion SDKの型をパッケージのルートからimportする by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/660
+- rich textのannotationsを既定値で埋めないようにする by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/668
+### New Features
+- メディアブロックでアップロード済みファイルを指定できるようにする by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/661
+- heading4とaudioブロックを作る関数を追加 by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/662
+- code・column・fileブロックのオプションを追加 by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/663
+- calloutで絵文字以外のアイコンを指定できるようにする by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/664
+- linkToPageでデータベースとコメントをリンク先に指定できるようにする by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/665
+- rich textのmentionとequationを作る関数を追加 by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/666
+- tabブロックを作る関数を追加 by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/667
+- paragraphでアイコンを指定できるようにする by @sota1235 in https://github.com/sota1235/notion-sdk-js-helper/pull/670
+
 ## [v4.0.9](https://github.com/sota1235/notion-sdk-js-helper/compare/v4.0.8...v4.0.9) - 2026-11-02
 
 ### Others
