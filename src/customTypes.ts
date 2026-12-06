@@ -34,6 +34,8 @@ export type NotionBlock<T extends string> = [
 // Enums
 export type Emoji = Extract<PageIconRequest, { emoji: any }>["emoji"];
 
+export type Icon = Emoji | PageIconRequest;
+
 export type RichTextForRequest = RichTextItemRequest;
 
 export type Language = CodeBlockObjectResponse["code"]["language"];

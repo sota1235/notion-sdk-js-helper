@@ -31,7 +31,7 @@ import {
   toggle,
   video,
 } from "./blockObjects.js";
-import type { ChildBlockObject } from "./customTypes.js";
+import type { ChildBlockObject, Icon } from "./customTypes.js";
 import { type RichText, richText } from "./richTextObject.js";
 
 type Text = string | RichText;
@@ -152,6 +152,16 @@ describe("blockObjects", () => {
           children: [callout("test", "🔥")],
         }),
       ).toMatchSnapshot();
+    });
+
+    test.each<Icon>([
+      { emoji: "🔥" },
+      { custom_emoji: { id: "custom-emoji-id" } },
+      { external: { url: "https://example.com/icon.png" } },
+      { file_upload: { id: "file-upload-id" } },
+      { icon: { name: "pizza", color: "blue" } },
+    ])("with icon object", (icon) => {
+      expect(callout("test", icon)).toMatchSnapshot();
     });
   });
 
