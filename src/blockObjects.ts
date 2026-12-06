@@ -414,11 +414,26 @@ export const template = (
 });
 
 // https://developers.notion.com/reference/block#link-to-page-blocks
-export const linkToPage = (pageId: string): NotionBlock<"link_to_page"> => ({
+// A string is treated as a page ID.
+type LinkTarget = string | { databaseId: string } | { commentId: string };
+
+function linkTarget(target: LinkTarget) {
+  if (typeof target === "string") {
+    return { page_id: target };
+  }
+
+  if ("databaseId" in target) {
+    return { type: "database_id", database_id: target.databaseId } as const;
+  }
+
+  return { type: "comment_id", comment_id: target.commentId } as const;
+}
+
+export const linkToPage = (
+  target: LinkTarget,
+): NotionBlock<"link_to_page"> => ({
   type: "link_to_page",
-  link_to_page: {
-    page_id: pageId,
-  },
+  link_to_page: linkTarget(target),
 });
 
 // https://developers.notion.com/reference/block#synced-block-blocks

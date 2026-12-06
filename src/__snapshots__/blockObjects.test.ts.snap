@@ -2023,6 +2023,26 @@ exports[`blockObjects > image > with option 1`] = `
 }
 `;
 
+exports[`blockObjects > linkToPage > comment 1`] = `
+{
+  "link_to_page": {
+    "comment_id": "commentId",
+    "type": "comment_id",
+  },
+  "type": "link_to_page",
+}
+`;
+
+exports[`blockObjects > linkToPage > database 1`] = `
+{
+  "link_to_page": {
+    "database_id": "databaseId",
+    "type": "database_id",
+  },
+  "type": "link_to_page",
+}
+`;
+
 exports[`blockObjects > linkToPage > default 1`] = `
 {
   "link_to_page": {
