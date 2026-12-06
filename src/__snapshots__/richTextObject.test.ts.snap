@@ -2,14 +2,6 @@
 
 exports[`richTextObject > equation > default 1`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "equation": {
     "expression": "e = mc^2",
   },
@@ -20,12 +12,7 @@ exports[`richTextObject > equation > default 1`] = `
 exports[`richTextObject > equation > with annotation 1`] = `
 {
   "annotations": {
-    "bold": false,
-    "code": false,
     "color": "red",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
   },
   "equation": {
     "expression": "e = mc^2",
@@ -36,14 +23,6 @@ exports[`richTextObject > equation > with annotation 1`] = `
 
 exports[`richTextObject > mention > target 1`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "mention": {
     "user": {
       "id": "user-id",
@@ -55,14 +34,6 @@ exports[`richTextObject > mention > target 1`] = `
 
 exports[`richTextObject > mention > target 2`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "mention": {
     "date": {
       "start": "2026-12-06",
@@ -74,14 +45,6 @@ exports[`richTextObject > mention > target 2`] = `
 
 exports[`richTextObject > mention > target 3`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "mention": {
     "page": {
       "id": "page-id",
@@ -93,14 +56,6 @@ exports[`richTextObject > mention > target 3`] = `
 
 exports[`richTextObject > mention > target 4`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "mention": {
     "database": {
       "id": "database-id",
@@ -112,14 +67,6 @@ exports[`richTextObject > mention > target 4`] = `
 
 exports[`richTextObject > mention > target 5`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "mention": {
     "template_mention": {
       "template_mention_date": "today",
@@ -131,14 +78,6 @@ exports[`richTextObject > mention > target 5`] = `
 
 exports[`richTextObject > mention > target 6`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "mention": {
     "custom_emoji": {
       "id": "custom-emoji-id",
@@ -151,12 +90,7 @@ exports[`richTextObject > mention > target 6`] = `
 exports[`richTextObject > mention > with annotation 1`] = `
 {
   "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
     "italic": true,
-    "strikethrough": false,
-    "underline": false,
   },
   "mention": {
     "page": {
@@ -169,14 +103,6 @@ exports[`richTextObject > mention > with annotation 1`] = `
 
 exports[`richTextObject > richText > default 1`] = `
 {
-  "annotations": {
-    "bold": false,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
-  },
   "text": {
     "content": "test",
     "link": null,
@@ -189,11 +115,6 @@ exports[`richTextObject > richText > with annotation and link 1`] = `
 {
   "annotations": {
     "bold": true,
-    "code": false,
-    "color": "default",
-    "italic": false,
-    "strikethrough": false,
-    "underline": false,
   },
   "text": {
     "content": "test",
