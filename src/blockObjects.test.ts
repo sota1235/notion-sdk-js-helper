@@ -231,6 +231,21 @@ describe("blockObjects", () => {
         }),
       ).toMatchSnapshot();
     });
+
+    test("file upload", () => {
+      expect(embed({ fileUploadId: "file-upload-id" })).toMatchSnapshot();
+    });
+
+    test("file upload with option", () => {
+      expect(
+        embed(
+          { fileUploadId: "file-upload-id" },
+          {
+            captions: [richText("test2")],
+          },
+        ),
+      ).toMatchSnapshot();
+    });
   });
 
   describe("image", () => {

@@ -704,6 +704,48 @@ exports[`blockObjects > divider > default 1`] = `
 }
 `;
 
+exports[`blockObjects > embed > file upload 1`] = `
+{
+  "embed": {
+    "caption": undefined,
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
+  "type": "embed",
+}
+`;
+
+exports[`blockObjects > embed > file upload with option 1`] = `
+{
+  "embed": {
+    "caption": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test2",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
+  "type": "embed",
+}
+`;
+
 exports[`blockObjects > embed > no option 1`] = `
 {
   "embed": {

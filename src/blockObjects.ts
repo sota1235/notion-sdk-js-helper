@@ -212,18 +212,31 @@ export const code = (
   },
 });
 
+// ID of a file uploaded with the File Upload API
+// https://developers.notion.com/reference/file-upload
+type FileUploadSource = { fileUploadId: string };
+
 // https://developers.notion.com/reference/block#embed-blocks
 export const embed = (
-  url: string,
+  source: string | FileUploadSource,
   options: {
     captions?: RichText[];
   } = {},
 ): NotionBlock<"embed"> => ({
   type: "embed",
-  embed: {
-    url,
-    caption: options.captions,
-  },
+  embed:
+    typeof source === "string"
+      ? {
+          url: source,
+          caption: options.captions,
+        }
+      : {
+          type: "file_upload",
+          file_upload: {
+            id: source.fileUploadId,
+          },
+          caption: options.captions,
+        },
 });
 
 // https://developers.notion.com/reference/block#image-blocks
