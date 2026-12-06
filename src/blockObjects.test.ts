@@ -239,6 +239,14 @@ describe("blockObjects", () => {
     test.each<TextForBlock>(testCasesForText)("code", (text) => {
       expect(code(text, "javascript")).toMatchSnapshot();
     });
+
+    test("with option", () => {
+      expect(
+        code("const a = 1;", "javascript", {
+          captions: [richText("caption")],
+        }),
+      ).toMatchSnapshot();
+    });
   });
 
   describe("embed", () => {
@@ -322,6 +330,10 @@ describe("blockObjects", () => {
         }),
       ).toMatchSnapshot();
     });
+
+    test("with name", () => {
+      expect(file("url", { name: "document.txt" })).toMatchSnapshot();
+    });
   });
 
   describe("pdf", () => {
@@ -403,6 +415,15 @@ describe("blockObjects", () => {
   });
 
   describe("columns", () => {
+    test("with width ratio", () => {
+      expect(
+        columnList([
+          column([paragraph("left")], { widthRatio: 0.25 }),
+          column([paragraph("right")], { widthRatio: 0.75 }),
+        ]),
+      ).toMatchSnapshot();
+    });
+
     test("default", () => {
       expect(
         columnList([
