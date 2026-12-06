@@ -56,6 +56,13 @@ const testCasesForText: TextForBlock[] = [
 
 describe("blockObjects", () => {
   describe("paragraph", () => {
+    test.each<Icon>([
+      "🔥",
+      { external: { url: "https://example.com/icon.png" } },
+    ])("with icon", (icon) => {
+      expect(paragraph("test", { icon })).toMatchSnapshot();
+    });
+
     test("with mention and equation", () => {
       expect(
         paragraph([
