@@ -11,6 +11,10 @@ import { DEFAULT_COLOR, type RichText, richText } from "./richTextObject.js";
 type Text = string | RichText;
 type TextForBlock = Text | Text[];
 
+function iconFor(icon: Icon): Exclude<Icon, string> {
+  return typeof icon === "string" ? { emoji: icon } : icon;
+}
+
 function forRichText(text: TextForBlock): RichText[] {
   if (Array.isArray(text)) {
     return text.map((t) => {
@@ -34,6 +38,7 @@ export const paragraph = (
   text: TextForBlock,
   options: {
     blockColor?: TextColor;
+    icon?: Icon;
     children?: ChildBlockObject[];
   } = {},
 ): NotionBlock<"paragraph"> => ({
@@ -41,6 +46,7 @@ export const paragraph = (
   paragraph: {
     rich_text: forRichText(text),
     color: options.blockColor ?? DEFAULT_COLOR,
+    ...(options.icon === undefined ? {} : { icon: iconFor(options.icon) }),
     children: options.children ?? undefined,
   },
 });
@@ -129,7 +135,7 @@ export const callout = (
   type: "callout",
   callout: {
     rich_text: forRichText(text),
-    icon: typeof icon === "string" ? { emoji: icon } : icon,
+    icon: iconFor(icon),
     color: options.blockColor ?? DEFAULT_COLOR,
     children: options.children ?? undefined,
   },
@@ -424,14 +430,7 @@ export const tab = (items: TabItem[]): TabBlock => ({
       type: "paragraph",
       paragraph: {
         rich_text: forRichText(item.title),
-        ...(item.icon === undefined
-          ? {}
-          : {
-              icon:
-                typeof item.icon === "string"
-                  ? { emoji: item.icon }
-                  : item.icon,
-            }),
+        ...(item.icon === undefined ? {} : { icon: iconFor(item.icon) }),
         children: item.children,
       },
     })),

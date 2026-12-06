@@ -1741,6 +1741,52 @@ exports[`blockObjects > paragraph > no option 4`] = `
 }
 `;
 
+exports[`blockObjects > paragraph > with icon 1`] = `
+{
+  "paragraph": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "emoji": "🔥",
+    },
+    "rich_text": [
+      {
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "paragraph",
+}
+`;
+
+exports[`blockObjects > paragraph > with icon 2`] = `
+{
+  "paragraph": {
+    "children": undefined,
+    "color": "default",
+    "icon": {
+      "external": {
+        "url": "https://example.com/icon.png",
+      },
+    },
+    "rich_text": [
+      {
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "paragraph",
+}
+`;
+
 exports[`blockObjects > paragraph > with mention and equation 1`] = `
 {
   "paragraph": {
