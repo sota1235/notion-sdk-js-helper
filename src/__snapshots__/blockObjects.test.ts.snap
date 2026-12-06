@@ -2841,6 +2841,201 @@ exports[`blockObjects > syncedBlock > default 4`] = `
 }
 `;
 
+exports[`blockObjects > tab > default 1`] = `
+{
+  "tab": {
+    "children": [
+      {
+        "paragraph": {
+          "children": undefined,
+          "rich_text": [
+            {
+              "annotations": {
+                "bold": false,
+                "code": false,
+                "color": "default",
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+              },
+              "text": {
+                "content": "Tab 1",
+                "link": null,
+              },
+              "type": "text",
+            },
+          ],
+        },
+        "type": "paragraph",
+      },
+      {
+        "paragraph": {
+          "children": undefined,
+          "rich_text": [
+            {
+              "annotations": {
+                "bold": false,
+                "code": false,
+                "color": "default",
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+              },
+              "text": {
+                "content": "Tab 2",
+                "link": null,
+              },
+              "type": "text",
+            },
+          ],
+        },
+        "type": "paragraph",
+      },
+    ],
+  },
+  "type": "tab",
+}
+`;
+
+exports[`blockObjects > tab > with icon and children 1`] = `
+{
+  "tab": {
+    "children": [
+      {
+        "paragraph": {
+          "children": [
+            {
+              "heading_1": {
+                "children": undefined,
+                "color": "default",
+                "is_toggleable": false,
+                "rich_text": [
+                  {
+                    "annotations": {
+                      "bold": false,
+                      "code": false,
+                      "color": "default",
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                    },
+                    "text": {
+                      "content": "heading",
+                      "link": null,
+                    },
+                    "type": "text",
+                  },
+                ],
+              },
+              "type": "heading_1",
+            },
+            {
+              "paragraph": {
+                "children": undefined,
+                "color": "default",
+                "rich_text": [
+                  {
+                    "annotations": {
+                      "bold": false,
+                      "code": false,
+                      "color": "default",
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                    },
+                    "text": {
+                      "content": "content",
+                      "link": null,
+                    },
+                    "type": "text",
+                  },
+                ],
+              },
+              "type": "paragraph",
+            },
+          ],
+          "icon": {
+            "emoji": "📝",
+          },
+          "rich_text": [
+            {
+              "annotations": {
+                "bold": true,
+                "code": false,
+                "color": "default",
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+              },
+              "text": {
+                "content": "Tab 1",
+                "link": null,
+              },
+              "type": "text",
+            },
+          ],
+        },
+        "type": "paragraph",
+      },
+      {
+        "paragraph": {
+          "children": [
+            {
+              "bulleted_list_item": {
+                "children": undefined,
+                "color": "default",
+                "rich_text": [
+                  {
+                    "annotations": {
+                      "bold": false,
+                      "code": false,
+                      "color": "default",
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                    },
+                    "text": {
+                      "content": "item",
+                      "link": null,
+                    },
+                    "type": "text",
+                  },
+                ],
+              },
+              "type": "bulleted_list_item",
+            },
+          ],
+          "icon": {
+            "external": {
+              "url": "https://example.com/icon.png",
+            },
+          },
+          "rich_text": [
+            {
+              "annotations": {
+                "bold": false,
+                "code": false,
+                "color": "default",
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+              },
+              "text": {
+                "content": "Tab 2",
+                "link": null,
+              },
+              "type": "text",
+            },
+          ],
+        },
+        "type": "paragraph",
+      },
+    ],
+  },
+  "type": "tab",
+}
+`;
+
 exports[`blockObjects > table > default 1`] = `
 {
   "table": {
