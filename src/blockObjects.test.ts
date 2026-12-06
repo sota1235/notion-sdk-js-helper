@@ -1,5 +1,6 @@
 import { describe, expect, test } from "vitest";
 import {
+  audio,
   bookmark,
   breadcrumb,
   bulletedListItem,
@@ -14,6 +15,7 @@ import {
   heading1,
   heading2,
   heading3,
+  heading4,
   image,
   linkToPage,
   numberedListItem,
@@ -110,6 +112,26 @@ describe("blockObjects", () => {
           isToggleable: true,
           children: [
             heading3("test", {
+              blockColor: "red_background",
+            }),
+          ],
+        }),
+      ).toMatchSnapshot();
+    });
+  });
+
+  describe("heading4", () => {
+    test.each<TextForBlock>(testCasesForText)("no option", (text) => {
+      expect(heading4(text)).toMatchSnapshot();
+    });
+
+    test("with option", () => {
+      expect(
+        heading4("test", {
+          blockColor: "gray_background",
+          isToggleable: true,
+          children: [
+            heading4("test", {
               blockColor: "red_background",
             }),
           ],
@@ -314,6 +336,24 @@ describe("blockObjects", () => {
     test("with option", () => {
       expect(
         pdf("url", {
+          captions: [richText("test2")],
+        }),
+      ).toMatchSnapshot();
+    });
+  });
+
+  describe("audio", () => {
+    test("file upload", () => {
+      expect(audio({ fileUploadId: "file-upload-id" })).toMatchSnapshot();
+    });
+
+    test("no option", () => {
+      expect(audio("url")).toMatchSnapshot();
+    });
+
+    test("with option", () => {
+      expect(
+        audio("url", {
           captions: [richText("test2")],
         }),
       ).toMatchSnapshot();

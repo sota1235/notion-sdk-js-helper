@@ -1,5 +1,58 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
+exports[`blockObjects > audio > file upload 1`] = `
+{
+  "audio": {
+    "caption": undefined,
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
+  "type": "audio",
+}
+`;
+
+exports[`blockObjects > audio > no option 1`] = `
+{
+  "audio": {
+    "caption": undefined,
+    "external": {
+      "url": "url",
+    },
+  },
+  "type": "audio",
+}
+`;
+
+exports[`blockObjects > audio > with option 1`] = `
+{
+  "audio": {
+    "caption": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test2",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+    "external": {
+      "url": "url",
+    },
+  },
+  "type": "audio",
+}
+`;
+
 exports[`blockObjects > bookmark > no option 1`] = `
 {
   "bookmark": {
@@ -1429,6 +1482,202 @@ exports[`blockObjects > heading3 > with option 1`] = `
     ],
   },
   "type": "heading_3",
+}
+`;
+
+exports[`blockObjects > heading4 > no option 1`] = `
+{
+  "heading_4": {
+    "children": undefined,
+    "color": "default",
+    "is_toggleable": false,
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "heading_4",
+}
+`;
+
+exports[`blockObjects > heading4 > no option 2`] = `
+{
+  "heading_4": {
+    "children": undefined,
+    "color": "default",
+    "is_toggleable": false,
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "heading_4",
+}
+`;
+
+exports[`blockObjects > heading4 > no option 3`] = `
+{
+  "heading_4": {
+    "children": undefined,
+    "color": "default",
+    "is_toggleable": false,
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+      {
+        "annotations": {
+          "bold": true,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test2",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "heading_4",
+}
+`;
+
+exports[`blockObjects > heading4 > no option 4`] = `
+{
+  "heading_4": {
+    "children": undefined,
+    "color": "default",
+    "is_toggleable": false,
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+      {
+        "annotations": {
+          "bold": true,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test2",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "heading_4",
+}
+`;
+
+exports[`blockObjects > heading4 > with option 1`] = `
+{
+  "heading_4": {
+    "children": [
+      {
+        "heading_4": {
+          "children": undefined,
+          "color": "red_background",
+          "is_toggleable": false,
+          "rich_text": [
+            {
+              "annotations": {
+                "bold": false,
+                "code": false,
+                "color": "default",
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+              },
+              "text": {
+                "content": "test",
+                "link": null,
+              },
+              "type": "text",
+            },
+          ],
+        },
+        "type": "heading_4",
+      },
+    ],
+    "color": "gray_background",
+    "is_toggleable": true,
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "test",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "heading_4",
 }
 `;
 

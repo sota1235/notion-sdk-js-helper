@@ -98,6 +98,24 @@ export const heading3 = (
   },
 });
 
+// https://developers.notion.com/reference/block#heading-four-blocks
+export const heading4 = (
+  text: TextForBlock,
+  options: {
+    blockColor?: TextColor;
+    isToggleable?: boolean;
+    children?: ChildBlockObject[];
+  } = {},
+): NotionBlock<"heading_4"> => ({
+  type: "heading_4",
+  heading_4: {
+    rich_text: forRichText(text),
+    color: options.blockColor ?? DEFAULT_COLOR,
+    is_toggleable: options.isToggleable ?? false,
+    children: options.children ?? undefined,
+  },
+});
+
 // https://developers.notion.com/reference/block#callout-blocks
 export const callout = (
   text: TextForBlock,
@@ -297,6 +315,18 @@ export const pdf = (
 ): NotionBlock<"pdf"> => ({
   type: "pdf",
   pdf: {
+    ...mediaSource(source),
+    caption: options.captions,
+  },
+});
+
+// https://developers.notion.com/reference/block#audio-blocks
+export const audio = (
+  source: string | FileUploadSource,
+  options: { captions?: RichText[] } = {},
+): NotionBlock<"audio"> => ({
+  type: "audio",
+  audio: {
     ...mediaSource(source),
     caption: options.captions,
   },
