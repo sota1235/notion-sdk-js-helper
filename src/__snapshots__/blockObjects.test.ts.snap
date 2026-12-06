@@ -2380,6 +2380,78 @@ exports[`blockObjects > paragraph > no option 4`] = `
 }
 `;
 
+exports[`blockObjects > paragraph > with mention and equation 1`] = `
+{
+  "paragraph": {
+    "children": undefined,
+    "color": "default",
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "see ",
+          "link": null,
+        },
+        "type": "text",
+      },
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "mention": {
+          "page": {
+            "id": "page-id",
+          },
+        },
+        "type": "mention",
+      },
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": " and ",
+          "link": null,
+        },
+        "type": "text",
+      },
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "equation": {
+          "expression": "e = mc^2",
+        },
+        "type": "equation",
+      },
+    ],
+  },
+  "type": "paragraph",
+}
+`;
+
 exports[`blockObjects > paragraph > with options 1`] = `
 {
   "paragraph": {
