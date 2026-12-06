@@ -23,6 +23,7 @@ import {
   pdf,
   quote,
   syncedBlock,
+  tab,
   table,
   tableOfContents,
   tableRow,
@@ -31,7 +32,11 @@ import {
   toggle,
   video,
 } from "./blockObjects.js";
-import type { ChildBlockObject, Icon } from "./customTypes.js";
+import type {
+  BlockObjectRequest,
+  ChildBlockObject,
+  Icon,
+} from "./customTypes.js";
 import {
   equation as equationText,
   mention,
@@ -470,6 +475,28 @@ describe("blockObjects", () => {
   describe("template", () => {
     test.each<TextForBlock>(testCasesForText)("default", (text) => {
       expect(template(text, [paragraph("test")])).toMatchSnapshot();
+    });
+  });
+
+  describe("tab", () => {
+    test("default", () => {
+      expect(tab([{ title: "Tab 1" }, { title: "Tab 2" }])).toMatchSnapshot();
+    });
+
+    test("with icon and children", () => {
+      const block: BlockObjectRequest = tab([
+        {
+          title: richText("Tab 1", { bold: true }),
+          icon: "📝",
+          children: [heading1("heading"), paragraph("content")],
+        },
+        {
+          title: "Tab 2",
+          icon: { external: { url: "https://example.com/icon.png" } },
+          children: [bulletedListItem("item")],
+        },
+      ]);
+      expect(block).toMatchSnapshot();
     });
   });
 

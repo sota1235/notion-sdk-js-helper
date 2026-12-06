@@ -1,4 +1,5 @@
 import type {
+  BlockObjectRequest,
   ChildBlockObject,
   Icon,
   Language,
@@ -398,6 +399,42 @@ export const column = (
     ...(options.widthRatio === undefined
       ? {}
       : { width_ratio: options.widthRatio }),
+  },
+});
+
+// Tab blocks are only typed for the top level by the SDK, so tab() returns
+// the top-level type and cannot be used as a child of other blocks.
+type TabBlock = Extract<BlockObjectRequest, { tab: any }>;
+type TabItemChild = Exclude<
+  TabBlock["tab"]["children"][number]["paragraph"]["children"],
+  undefined
+>[number];
+
+// Each item is a tab: title is the tab label, children are the tab contents.
+export type TabItem = {
+  title: TextForBlock;
+  icon?: Icon;
+  children?: TabItemChild[];
+};
+
+export const tab = (items: TabItem[]): TabBlock => ({
+  type: "tab",
+  tab: {
+    children: items.map((item) => ({
+      type: "paragraph",
+      paragraph: {
+        rich_text: forRichText(item.title),
+        ...(item.icon === undefined
+          ? {}
+          : {
+              icon:
+                typeof item.icon === "string"
+                  ? { emoji: item.icon }
+                  : item.icon,
+            }),
+        children: item.children,
+      },
+    })),
   },
 });
 
