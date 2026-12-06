@@ -2,6 +2,7 @@ import type { TextRichTextItemResponse } from "@notionhq/client";
 import type {
   Annotation,
   AnnotationForRequest,
+  MentionForRequest,
   RichTextForRequest,
   TextColor,
 } from "./customTypes.js";
@@ -20,6 +21,34 @@ export const richText = (
   text: {
     content: text,
     link: link === undefined ? null : linkObject(link),
+  },
+  annotations: {
+    ...defaultAnnotation,
+    ...annotation,
+  },
+});
+
+// https://developers.notion.com/reference/rich-text#mention
+export const mention = (
+  target: MentionForRequest,
+  annotation?: AnnotationForRequest,
+): RichTextForRequest => ({
+  type: "mention",
+  mention: target,
+  annotations: {
+    ...defaultAnnotation,
+    ...annotation,
+  },
+});
+
+// https://developers.notion.com/reference/rich-text#equation
+export const equation = (
+  expression: string,
+  annotation?: AnnotationForRequest,
+): RichTextForRequest => ({
+  type: "equation",
+  equation: {
+    expression,
   },
   annotations: {
     ...defaultAnnotation,

@@ -32,7 +32,12 @@ import {
   video,
 } from "./blockObjects.js";
 import type { ChildBlockObject, Icon } from "./customTypes.js";
-import { type RichText, richText } from "./richTextObject.js";
+import {
+  equation as equationText,
+  mention,
+  type RichText,
+  richText,
+} from "./richTextObject.js";
 
 type Text = string | RichText;
 type TextForBlock = Text | Text[];
@@ -46,6 +51,17 @@ const testCasesForText: TextForBlock[] = [
 
 describe("blockObjects", () => {
   describe("paragraph", () => {
+    test("with mention and equation", () => {
+      expect(
+        paragraph([
+          "see ",
+          mention({ page: { id: "page-id" } }),
+          " and ",
+          equationText("e = mc^2"),
+        ]),
+      ).toMatchSnapshot();
+    });
+
     test.each<TextForBlock>(testCasesForText)("no option", (text) => {
       expect(paragraph(text)).toMatchSnapshot();
     });

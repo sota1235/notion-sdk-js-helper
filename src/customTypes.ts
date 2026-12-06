@@ -38,6 +38,11 @@ export type Icon = Emoji | PageIconRequest;
 
 export type RichTextForRequest = RichTextItemRequest;
 
+export type MentionForRequest = Extract<
+  RichTextItemRequest,
+  { mention: any }
+>["mention"];
+
 export type Language = CodeBlockObjectResponse["code"]["language"];
 
 export type TextColor = ApiColor;
