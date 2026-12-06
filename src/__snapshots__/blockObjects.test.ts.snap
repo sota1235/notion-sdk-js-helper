@@ -628,6 +628,49 @@ exports[`blockObjects > code > code 4`] = `
 }
 `;
 
+exports[`blockObjects > code > with option 1`] = `
+{
+  "code": {
+    "caption": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "caption",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+    "language": "javascript",
+    "rich_text": [
+      {
+        "annotations": {
+          "bold": false,
+          "code": false,
+          "color": "default",
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+        },
+        "text": {
+          "content": "const a = 1;",
+          "link": null,
+        },
+        "type": "text",
+      },
+    ],
+  },
+  "type": "code",
+}
+`;
+
 exports[`blockObjects > columns > default 1`] = `
 {
   "column_list": {
@@ -741,6 +784,80 @@ exports[`blockObjects > columns > default 1`] = `
               "type": "paragraph",
             },
           ],
+        },
+        "type": "column",
+      },
+    ],
+  },
+  "type": "column_list",
+}
+`;
+
+exports[`blockObjects > columns > with width ratio 1`] = `
+{
+  "column_list": {
+    "children": [
+      {
+        "column": {
+          "children": [
+            {
+              "paragraph": {
+                "children": undefined,
+                "color": "default",
+                "rich_text": [
+                  {
+                    "annotations": {
+                      "bold": false,
+                      "code": false,
+                      "color": "default",
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                    },
+                    "text": {
+                      "content": "left",
+                      "link": null,
+                    },
+                    "type": "text",
+                  },
+                ],
+              },
+              "type": "paragraph",
+            },
+          ],
+          "width_ratio": 0.25,
+        },
+        "type": "column",
+      },
+      {
+        "column": {
+          "children": [
+            {
+              "paragraph": {
+                "children": undefined,
+                "color": "default",
+                "rich_text": [
+                  {
+                    "annotations": {
+                      "bold": false,
+                      "code": false,
+                      "color": "default",
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                    },
+                    "text": {
+                      "content": "right",
+                      "link": null,
+                    },
+                    "type": "text",
+                  },
+                ],
+              },
+              "type": "paragraph",
+            },
+          ],
+          "width_ratio": 0.75,
         },
         "type": "column",
       },
@@ -864,6 +981,19 @@ exports[`blockObjects > file > no option 1`] = `
     "external": {
       "url": "url",
     },
+  },
+  "type": "file",
+}
+`;
+
+exports[`blockObjects > file > with name 1`] = `
+{
+  "file": {
+    "caption": undefined,
+    "external": {
+      "url": "url",
+    },
+    "name": "document.txt",
   },
   "type": "file",
 }

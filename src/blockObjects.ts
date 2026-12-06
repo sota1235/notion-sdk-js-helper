@@ -222,11 +222,13 @@ export const toggle = (
 export const code = (
   text: TextForBlock,
   language: Language,
+  options: { captions?: RichText[] } = {},
 ): NotionBlock<"code"> => ({
   type: "code",
   code: {
     rich_text: forRichText(text),
     language,
+    ...(options.captions === undefined ? {} : { caption: options.captions }),
   },
 });
 
@@ -299,12 +301,13 @@ export const video = (
 // https://developers.notion.com/reference/block#file-blocks
 export const file = (
   source: string | FileUploadSource,
-  options: { captions?: RichText[] } = {},
+  options: { captions?: RichText[]; name?: string } = {},
 ): NotionBlock<"file"> => ({
   type: "file",
   file: {
     ...mediaSource(source),
     caption: options.captions,
+    ...(options.name === undefined ? {} : { name: options.name }),
   },
 });
 
@@ -389,10 +392,14 @@ export const columnList = (
 // https://developers.notion.com/reference/block#column-list-and-column-blocks
 export const column = (
   children: ChildBlockObject[],
+  options: { widthRatio?: number } = {},
 ): NotionBlock<"column"> => ({
   type: "column",
   column: {
     children,
+    ...(options.widthRatio === undefined
+      ? {}
+      : { width_ratio: options.widthRatio }),
   },
 });
 
