@@ -461,6 +461,14 @@ describe("blockObjects", () => {
     test("default", () => {
       expect(linkToPage("pageId")).toMatchSnapshot();
     });
+
+    test("database", () => {
+      expect(linkToPage({ databaseId: "databaseId" })).toMatchSnapshot();
+    });
+
+    test("comment", () => {
+      expect(linkToPage({ commentId: "commentId" })).toMatchSnapshot();
+    });
   });
 
   describe("syncedBlock", () => {
