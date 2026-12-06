@@ -9,6 +9,11 @@ import type {
 
 export const DEFAULT_COLOR: TextColor = "default";
 
+// Omitted annotations fall back to the Notion API defaults.
+function annotationsFor(annotation: AnnotationForRequest | undefined) {
+  return annotation === undefined ? {} : { annotations: annotation };
+}
+
 // https://developers.notion.com/reference/rich-text
 export type RichText = ReturnType<typeof richText>;
 
@@ -22,10 +27,7 @@ export const richText = (
     content: text,
     link: link === undefined ? null : linkObject(link),
   },
-  annotations: {
-    ...defaultAnnotation,
-    ...annotation,
-  },
+  ...annotationsFor(annotation),
 });
 
 // https://developers.notion.com/reference/rich-text#mention
@@ -35,10 +37,7 @@ export const mention = (
 ): RichTextForRequest => ({
   type: "mention",
   mention: target,
-  annotations: {
-    ...defaultAnnotation,
-    ...annotation,
-  },
+  ...annotationsFor(annotation),
 });
 
 // https://developers.notion.com/reference/rich-text#equation
@@ -50,10 +49,7 @@ export const equation = (
   equation: {
     expression,
   },
-  annotations: {
-    ...defaultAnnotation,
-    ...annotation,
-  },
+  ...annotationsFor(annotation),
 });
 
 // https://developers.notion.com/reference/rich-text#link-objects

@@ -30,14 +30,6 @@ exports[`blockObjects > audio > with option 1`] = `
   "audio": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -68,14 +60,6 @@ exports[`blockObjects > bookmark > with option 1`] = `
   "bookmark": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -103,14 +87,6 @@ exports[`blockObjects > bulletedListItem > no option 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -130,14 +106,6 @@ exports[`blockObjects > bulletedListItem > no option 2`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -157,14 +125,6 @@ exports[`blockObjects > bulletedListItem > no option 3`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -174,11 +134,6 @@ exports[`blockObjects > bulletedListItem > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -199,14 +154,6 @@ exports[`blockObjects > bulletedListItem > no option 4`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -216,11 +163,6 @@ exports[`blockObjects > bulletedListItem > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -244,14 +186,6 @@ exports[`blockObjects > bulletedListItem > with option 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -266,14 +200,6 @@ exports[`blockObjects > bulletedListItem > with option 1`] = `
     "color": "gray_background",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -296,14 +222,6 @@ exports[`blockObjects > callout > no option 1`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -326,14 +244,6 @@ exports[`blockObjects > callout > no option 2`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -356,14 +266,6 @@ exports[`blockObjects > callout > no option 3`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -373,11 +275,6 @@ exports[`blockObjects > callout > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -401,14 +298,6 @@ exports[`blockObjects > callout > no option 4`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -418,11 +307,6 @@ exports[`blockObjects > callout > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -446,14 +330,6 @@ exports[`blockObjects > callout > with icon object 1`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -478,14 +354,6 @@ exports[`blockObjects > callout > with icon object 2`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -510,14 +378,6 @@ exports[`blockObjects > callout > with icon object 3`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -542,14 +402,6 @@ exports[`blockObjects > callout > with icon object 4`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -575,14 +427,6 @@ exports[`blockObjects > callout > with icon object 5`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -608,14 +452,6 @@ exports[`blockObjects > callout > with option 1`] = `
           },
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -633,14 +469,6 @@ exports[`blockObjects > callout > with option 1`] = `
     },
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -659,14 +487,6 @@ exports[`blockObjects > code > code 1`] = `
     "language": "javascript",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -685,14 +505,6 @@ exports[`blockObjects > code > code 2`] = `
     "language": "javascript",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -711,14 +523,6 @@ exports[`blockObjects > code > code 3`] = `
     "language": "javascript",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -728,11 +532,6 @@ exports[`blockObjects > code > code 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -752,14 +551,6 @@ exports[`blockObjects > code > code 4`] = `
     "language": "javascript",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -769,11 +560,6 @@ exports[`blockObjects > code > code 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -792,14 +578,6 @@ exports[`blockObjects > code > with option 1`] = `
   "code": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "caption",
           "link": null,
@@ -810,14 +588,6 @@ exports[`blockObjects > code > with option 1`] = `
     "language": "javascript",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "const a = 1;",
           "link": null,
@@ -844,14 +614,6 @@ exports[`blockObjects > columns > default 1`] = `
                 "is_toggleable": false,
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "test",
                       "link": null,
@@ -870,11 +632,6 @@ exports[`blockObjects > columns > default 1`] = `
                   {
                     "annotations": {
                       "bold": true,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
                     },
                     "text": {
                       "content": "test",
@@ -900,14 +657,6 @@ exports[`blockObjects > columns > default 1`] = `
                 "is_toggleable": false,
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "test",
                       "link": null,
@@ -924,14 +673,6 @@ exports[`blockObjects > columns > default 1`] = `
                 "color": "default",
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "test",
                       "link": null,
@@ -965,14 +706,6 @@ exports[`blockObjects > columns > with width ratio 1`] = `
                 "color": "default",
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "left",
                       "link": null,
@@ -997,14 +730,6 @@ exports[`blockObjects > columns > with width ratio 1`] = `
                 "color": "default",
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "right",
                       "link": null,
@@ -1051,14 +776,6 @@ exports[`blockObjects > embed > file upload with option 1`] = `
   "embed": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -1090,14 +807,6 @@ exports[`blockObjects > embed > with option 1`] = `
   "embed": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -1163,14 +872,6 @@ exports[`blockObjects > file > with option 1`] = `
   "file": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -1194,14 +895,6 @@ exports[`blockObjects > heading1 > no option 1`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1222,14 +915,6 @@ exports[`blockObjects > heading1 > no option 2`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1250,14 +935,6 @@ exports[`blockObjects > heading1 > no option 3`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1267,11 +944,6 @@ exports[`blockObjects > heading1 > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1293,14 +965,6 @@ exports[`blockObjects > heading1 > no option 4`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1310,11 +974,6 @@ exports[`blockObjects > heading1 > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1339,14 +998,6 @@ exports[`blockObjects > heading1 > with option 1`] = `
           "is_toggleable": false,
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -1362,14 +1013,6 @@ exports[`blockObjects > heading1 > with option 1`] = `
     "is_toggleable": true,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1390,14 +1033,6 @@ exports[`blockObjects > heading2 > no option 1`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1418,14 +1053,6 @@ exports[`blockObjects > heading2 > no option 2`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1446,14 +1073,6 @@ exports[`blockObjects > heading2 > no option 3`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1463,11 +1082,6 @@ exports[`blockObjects > heading2 > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1489,14 +1103,6 @@ exports[`blockObjects > heading2 > no option 4`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1506,11 +1112,6 @@ exports[`blockObjects > heading2 > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1535,14 +1136,6 @@ exports[`blockObjects > heading2 > with option 1`] = `
           "is_toggleable": false,
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -1558,14 +1151,6 @@ exports[`blockObjects > heading2 > with option 1`] = `
     "is_toggleable": true,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1586,14 +1171,6 @@ exports[`blockObjects > heading3 > no option 1`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1614,14 +1191,6 @@ exports[`blockObjects > heading3 > no option 2`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1642,14 +1211,6 @@ exports[`blockObjects > heading3 > no option 3`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1659,11 +1220,6 @@ exports[`blockObjects > heading3 > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1685,14 +1241,6 @@ exports[`blockObjects > heading3 > no option 4`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1702,11 +1250,6 @@ exports[`blockObjects > heading3 > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1731,14 +1274,6 @@ exports[`blockObjects > heading3 > with option 1`] = `
           "is_toggleable": false,
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -1754,14 +1289,6 @@ exports[`blockObjects > heading3 > with option 1`] = `
     "is_toggleable": true,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1782,14 +1309,6 @@ exports[`blockObjects > heading4 > no option 1`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1810,14 +1329,6 @@ exports[`blockObjects > heading4 > no option 2`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1838,14 +1349,6 @@ exports[`blockObjects > heading4 > no option 3`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1855,11 +1358,6 @@ exports[`blockObjects > heading4 > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1881,14 +1379,6 @@ exports[`blockObjects > heading4 > no option 4`] = `
     "is_toggleable": false,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -1898,11 +1388,6 @@ exports[`blockObjects > heading4 > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -1927,14 +1412,6 @@ exports[`blockObjects > heading4 > with option 1`] = `
           "is_toggleable": false,
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -1950,14 +1427,6 @@ exports[`blockObjects > heading4 > with option 1`] = `
     "is_toggleable": true,
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2000,14 +1469,6 @@ exports[`blockObjects > image > with option 1`] = `
   "image": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -2059,14 +1520,6 @@ exports[`blockObjects > numberedListItem > no option 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2086,14 +1539,6 @@ exports[`blockObjects > numberedListItem > no option 2`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2113,14 +1558,6 @@ exports[`blockObjects > numberedListItem > no option 3`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2130,11 +1567,6 @@ exports[`blockObjects > numberedListItem > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -2155,14 +1587,6 @@ exports[`blockObjects > numberedListItem > no option 4`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2172,11 +1596,6 @@ exports[`blockObjects > numberedListItem > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -2200,14 +1619,6 @@ exports[`blockObjects > numberedListItem > with option 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -2222,14 +1633,6 @@ exports[`blockObjects > numberedListItem > with option 1`] = `
     "color": "gray_background",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2249,14 +1652,6 @@ exports[`blockObjects > paragraph > no option 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2276,14 +1671,6 @@ exports[`blockObjects > paragraph > no option 2`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2303,14 +1690,6 @@ exports[`blockObjects > paragraph > no option 3`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2320,11 +1699,6 @@ exports[`blockObjects > paragraph > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -2345,14 +1719,6 @@ exports[`blockObjects > paragraph > no option 4`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2362,11 +1728,6 @@ exports[`blockObjects > paragraph > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -2387,14 +1748,6 @@ exports[`blockObjects > paragraph > with mention and equation 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "see ",
           "link": null,
@@ -2402,14 +1755,6 @@ exports[`blockObjects > paragraph > with mention and equation 1`] = `
         "type": "text",
       },
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "mention": {
           "page": {
             "id": "page-id",
@@ -2418,14 +1763,6 @@ exports[`blockObjects > paragraph > with mention and equation 1`] = `
         "type": "mention",
       },
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": " and ",
           "link": null,
@@ -2433,14 +1770,6 @@ exports[`blockObjects > paragraph > with mention and equation 1`] = `
         "type": "text",
       },
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "equation": {
           "expression": "e = mc^2",
         },
@@ -2462,14 +1791,6 @@ exports[`blockObjects > paragraph > with options 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test2",
                 "link": null,
@@ -2484,14 +1805,6 @@ exports[`blockObjects > paragraph > with options 1`] = `
     "color": "red_background",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2534,14 +1847,6 @@ exports[`blockObjects > pdf > with option 1`] = `
   "pdf": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
@@ -2564,14 +1869,6 @@ exports[`blockObjects > quote > no option 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2591,14 +1888,6 @@ exports[`blockObjects > quote > no option 2`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2618,14 +1907,6 @@ exports[`blockObjects > quote > no option 3`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2635,11 +1916,6 @@ exports[`blockObjects > quote > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -2660,14 +1936,6 @@ exports[`blockObjects > quote > no option 4`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2677,11 +1945,6 @@ exports[`blockObjects > quote > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -2705,14 +1968,6 @@ exports[`blockObjects > quote > with option 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -2727,14 +1982,6 @@ exports[`blockObjects > quote > with option 1`] = `
     "color": "gray_background",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -2767,14 +2014,6 @@ exports[`blockObjects > syncedBlock > default 2`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -2814,14 +2053,6 @@ exports[`blockObjects > syncedBlock > default 4`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -2850,14 +2081,6 @@ exports[`blockObjects > tab > default 1`] = `
           "children": undefined,
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "Tab 1",
                 "link": null,
@@ -2873,14 +2096,6 @@ exports[`blockObjects > tab > default 1`] = `
           "children": undefined,
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "Tab 2",
                 "link": null,
@@ -2911,14 +2126,6 @@ exports[`blockObjects > tab > with icon and children 1`] = `
                 "is_toggleable": false,
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "heading",
                       "link": null,
@@ -2935,14 +2142,6 @@ exports[`blockObjects > tab > with icon and children 1`] = `
                 "color": "default",
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "content",
                       "link": null,
@@ -2961,11 +2160,6 @@ exports[`blockObjects > tab > with icon and children 1`] = `
             {
               "annotations": {
                 "bold": true,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
               },
               "text": {
                 "content": "Tab 1",
@@ -2986,14 +2180,6 @@ exports[`blockObjects > tab > with icon and children 1`] = `
                 "color": "default",
                 "rich_text": [
                   {
-                    "annotations": {
-                      "bold": false,
-                      "code": false,
-                      "color": "default",
-                      "italic": false,
-                      "strikethrough": false,
-                      "underline": false,
-                    },
                     "text": {
                       "content": "item",
                       "link": null,
@@ -3012,14 +2198,6 @@ exports[`blockObjects > tab > with icon and children 1`] = `
           },
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "Tab 2",
                 "link": null,
@@ -3045,14 +2223,6 @@ exports[`blockObjects > table > default 1`] = `
           "cells": [
             [
               {
-                "annotations": {
-                  "bold": false,
-                  "code": false,
-                  "color": "default",
-                  "italic": false,
-                  "strikethrough": false,
-                  "underline": false,
-                },
                 "text": {
                   "content": "test",
                   "link": null,
@@ -3082,14 +2252,6 @@ exports[`blockObjects > table > default 2`] = `
           "cells": [
             [
               {
-                "annotations": {
-                  "bold": false,
-                  "code": false,
-                  "color": "default",
-                  "italic": false,
-                  "strikethrough": false,
-                  "underline": false,
-                },
                 "text": {
                   "content": "test",
                   "link": null,
@@ -3119,14 +2281,6 @@ exports[`blockObjects > table > default 3`] = `
           "cells": [
             [
               {
-                "annotations": {
-                  "bold": false,
-                  "code": false,
-                  "color": "default",
-                  "italic": false,
-                  "strikethrough": false,
-                  "underline": false,
-                },
                 "text": {
                   "content": "test",
                   "link": null,
@@ -3175,14 +2329,6 @@ exports[`blockObjects > template > default 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -3196,14 +2342,6 @@ exports[`blockObjects > template > default 1`] = `
     ],
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3226,14 +2364,6 @@ exports[`blockObjects > template > default 2`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -3247,14 +2377,6 @@ exports[`blockObjects > template > default 2`] = `
     ],
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3277,14 +2399,6 @@ exports[`blockObjects > template > default 3`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -3298,14 +2412,6 @@ exports[`blockObjects > template > default 3`] = `
     ],
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3315,11 +2421,6 @@ exports[`blockObjects > template > default 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -3343,14 +2444,6 @@ exports[`blockObjects > template > default 4`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -3364,14 +2457,6 @@ exports[`blockObjects > template > default 4`] = `
     ],
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3381,11 +2466,6 @@ exports[`blockObjects > template > default 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -3407,14 +2487,6 @@ exports[`blockObjects > todo > no option 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3435,14 +2507,6 @@ exports[`blockObjects > todo > no option 2`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3463,14 +2527,6 @@ exports[`blockObjects > todo > no option 3`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3480,11 +2536,6 @@ exports[`blockObjects > todo > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -3506,14 +2557,6 @@ exports[`blockObjects > todo > no option 4`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3523,11 +2566,6 @@ exports[`blockObjects > todo > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -3553,14 +2591,6 @@ exports[`blockObjects > todo > with option 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -3575,14 +2605,6 @@ exports[`blockObjects > todo > with option 1`] = `
     "color": "gray_background",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3602,14 +2624,6 @@ exports[`blockObjects > toggle > no option 1`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3629,14 +2643,6 @@ exports[`blockObjects > toggle > no option 2`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3656,14 +2662,6 @@ exports[`blockObjects > toggle > no option 3`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3673,11 +2671,6 @@ exports[`blockObjects > toggle > no option 3`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -3698,14 +2691,6 @@ exports[`blockObjects > toggle > no option 4`] = `
     "color": "default",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3715,11 +2700,6 @@ exports[`blockObjects > toggle > no option 4`] = `
       {
         "annotations": {
           "bold": true,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
         },
         "text": {
           "content": "test2",
@@ -3743,14 +2723,6 @@ exports[`blockObjects > toggle > with option 1`] = `
           "color": "default",
           "rich_text": [
             {
-              "annotations": {
-                "bold": false,
-                "code": false,
-                "color": "default",
-                "italic": false,
-                "strikethrough": false,
-                "underline": false,
-              },
               "text": {
                 "content": "test",
                 "link": null,
@@ -3765,14 +2737,6 @@ exports[`blockObjects > toggle > with option 1`] = `
     "color": "gray_background",
     "rich_text": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test",
           "link": null,
@@ -3816,14 +2780,6 @@ exports[`blockObjects > video > with option 1`] = `
   "video": {
     "caption": [
       {
-        "annotations": {
-          "bold": false,
-          "code": false,
-          "color": "default",
-          "italic": false,
-          "strikethrough": false,
-          "underline": false,
-        },
         "text": {
           "content": "test2",
           "link": null,
