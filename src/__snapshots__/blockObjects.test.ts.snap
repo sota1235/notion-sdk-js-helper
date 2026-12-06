@@ -791,6 +791,19 @@ exports[`blockObjects > equation > default 1`] = `
 }
 `;
 
+exports[`blockObjects > file > file upload 1`] = `
+{
+  "file": {
+    "caption": undefined,
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
+  "type": "file",
+}
+`;
+
 exports[`blockObjects > file > no option 1`] = `
 {
   "file": {
@@ -1419,6 +1432,19 @@ exports[`blockObjects > heading3 > with option 1`] = `
 }
 `;
 
+exports[`blockObjects > image > file upload 1`] = `
+{
+  "image": {
+    "caption": undefined,
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
+  "type": "image",
+}
+`;
+
 exports[`blockObjects > image > no option 1`] = `
 {
   "image": {
@@ -1845,6 +1871,19 @@ exports[`blockObjects > paragraph > with options 1`] = `
     ],
   },
   "type": "paragraph",
+}
+`;
+
+exports[`blockObjects > pdf > file upload 1`] = `
+{
+  "pdf": {
+    "caption": undefined,
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
+  "type": "pdf",
 }
 `;
 
@@ -2918,6 +2957,19 @@ exports[`blockObjects > toggle > with option 1`] = `
     ],
   },
   "type": "toggle",
+}
+`;
+
+exports[`blockObjects > video > file upload 1`] = `
+{
+  "type": "video",
+  "video": {
+    "caption": undefined,
+    "file_upload": {
+      "id": "file-upload-id",
+    },
+    "type": "file_upload",
+  },
 }
 `;
 

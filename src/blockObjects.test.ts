@@ -249,6 +249,10 @@ describe("blockObjects", () => {
   });
 
   describe("image", () => {
+    test("file upload", () => {
+      expect(image({ fileUploadId: "file-upload-id" })).toMatchSnapshot();
+    });
+
     test("no option", () => {
       expect(image("url")).toMatchSnapshot();
     });
@@ -263,6 +267,10 @@ describe("blockObjects", () => {
   });
 
   describe("video", () => {
+    test("file upload", () => {
+      expect(video({ fileUploadId: "file-upload-id" })).toMatchSnapshot();
+    });
+
     test("no option", () => {
       expect(video("url")).toMatchSnapshot();
     });
@@ -277,6 +285,10 @@ describe("blockObjects", () => {
   });
 
   describe("file", () => {
+    test("file upload", () => {
+      expect(file({ fileUploadId: "file-upload-id" })).toMatchSnapshot();
+    });
+
     test("no option", () => {
       expect(file("url")).toMatchSnapshot();
     });
@@ -291,6 +303,10 @@ describe("blockObjects", () => {
   });
 
   describe("pdf", () => {
+    test("file upload", () => {
+      expect(pdf({ fileUploadId: "file-upload-id" })).toMatchSnapshot();
+    });
+
     test("no option", () => {
       expect(pdf("url")).toMatchSnapshot();
     });

@@ -216,6 +216,17 @@ export const code = (
 // https://developers.notion.com/reference/file-upload
 type FileUploadSource = { fileUploadId: string };
 
+function mediaSource(source: string | FileUploadSource) {
+  if (typeof source === "string") {
+    return { external: { url: source } };
+  }
+
+  return {
+    type: "file_upload",
+    file_upload: { id: source.fileUploadId },
+  } as const;
+}
+
 // https://developers.notion.com/reference/block#embed-blocks
 export const embed = (
   source: string | FileUploadSource,
@@ -241,60 +252,52 @@ export const embed = (
 
 // https://developers.notion.com/reference/block#image-blocks
 export const image = (
-  url: string,
+  source: string | FileUploadSource,
   options: {
     captions?: RichText[];
   } = {},
 ): NotionBlock<"image"> => ({
   type: "image",
   image: {
-    external: {
-      url,
-    },
+    ...mediaSource(source),
     caption: options.captions,
   },
 });
 
 // https://developers.notion.com/reference/block#video-blocks
 export const video = (
-  url: string,
+  source: string | FileUploadSource,
   options: {
     captions?: RichText[];
   } = {},
 ): NotionBlock<"video"> => ({
   type: "video",
   video: {
-    external: {
-      url,
-    },
+    ...mediaSource(source),
     caption: options.captions,
   },
 });
 
 // https://developers.notion.com/reference/block#file-blocks
 export const file = (
-  url: string,
+  source: string | FileUploadSource,
   options: { captions?: RichText[] } = {},
 ): NotionBlock<"file"> => ({
   type: "file",
   file: {
-    external: {
-      url,
-    },
+    ...mediaSource(source),
     caption: options.captions,
   },
 });
 
 // https://developers.notion.com/reference/block#pdf-blocks
 export const pdf = (
-  url: string,
+  source: string | FileUploadSource,
   options: { captions?: RichText[] } = {},
 ): NotionBlock<"pdf"> => ({
   type: "pdf",
   pdf: {
-    external: {
-      url,
-    },
+    ...mediaSource(source),
     caption: options.captions,
   },
 });
