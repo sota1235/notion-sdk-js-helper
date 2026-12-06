@@ -1,4 +1,4 @@
-import type { PageObjectResponse } from "@notionhq/client/build/src/api-endpoints.js";
+import type { PageObjectResponse } from "@notionhq/client";
 import { describe, it } from "vitest";
 import { isExactProperty } from "./responseProperty.js";
 

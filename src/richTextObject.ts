@@ -1,4 +1,4 @@
-import type { TextRichTextItemResponse } from "@notionhq/client/build/src/api-endpoints.js";
+import type { TextRichTextItemResponse } from "@notionhq/client";
 import type {
   Annotation,
   AnnotationForRequest,

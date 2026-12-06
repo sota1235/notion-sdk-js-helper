@@ -1,4 +1,4 @@
-import type { BlockObjectResponse } from "@notionhq/client/build/src/api-endpoints.js";
+import type { BlockObjectResponse } from "@notionhq/client";
 
 export type SomeBlockObjectResponse<T extends string> = Extract<
   BlockObjectResponse,

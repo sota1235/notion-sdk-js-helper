@@ -1,19 +1,19 @@
 import type {
+  AnnotationResponse,
+  ApiColor,
   CodeBlockObjectResponse,
-  CreatePageParameters,
-  RichTextItemResponseCommon,
-} from "@notionhq/client/build/src/api-endpoints.js";
+  PageIconRequest,
+  RichTextItemRequest,
+  BlockObjectRequest as SdkBlockObjectRequest,
+} from "@notionhq/client";
 
-export type Annotation = RichTextItemResponseCommon["annotations"];
+export type Annotation = AnnotationResponse;
 export type AnnotationForRequest = Partial<Annotation>;
 
-// Workaround: Extract necessary types
-export type BlockObjectRequest = Exclude<
-  CreatePageParameters["children"],
-  undefined
->[0];
+export type BlockObjectRequest = SdkBlockObjectRequest;
 
 // Internal: BlockObjectWithSingleLevelOfChildrenRequest from the Notion SDK.
+// The SDK does not export it, so it is extracted from paragraph's children.
 // This represents blocks that can appear as children of other blocks.
 // Using this as the base for NotionBlock ensures that function return types
 // are assignable to ChildBlockObject, enabling composition like:
@@ -32,18 +32,13 @@ export type NotionBlock<T extends string> = [
   : Extract<BlockObjectWithChildren, { [key in T]: any }>;
 
 // Enums
-export type Emoji = Extract<
-  Exclude<NotionBlock<"callout">["callout"]["icon"], undefined>,
-  { [key in "emoji"]: any }
->["emoji"];
+export type Emoji = Extract<PageIconRequest, { emoji: any }>["emoji"];
 
-// hack :(
-export type RichTextForRequest =
-  NotionBlock<"heading_1">["heading_1"]["rich_text"][0];
+export type RichTextForRequest = RichTextItemRequest;
 
 export type Language = CodeBlockObjectResponse["code"]["language"];
 
-export type TextColor = Annotation["color"];
+export type TextColor = ApiColor;
 
 // Extract the children block type from NotionBlock.
 // Exclude `tab` because its type in BlockObjectRequestWithoutChildren (EmptyObject)
