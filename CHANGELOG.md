@@ -1,5 +1,7 @@
 # Changelog
 
+## [v5.0.1](https://github.com/sota1235/notion-sdk-js-helper/compare/v5.0.0...v5.0.1) - 2026-12-12
+
 ## [v5.0.0](https://github.com/sota1235/notion-sdk-js-helper/compare/v4.0.9...v5.0.0) - 2026-12-06
 
 ### Breaking Changes
