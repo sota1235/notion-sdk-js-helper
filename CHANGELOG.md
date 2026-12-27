@@ -1,5 +1,12 @@
 # Changelog
 
+## [v5.0.1](https://github.com/sota1235/notion-sdk-js-helper/compare/v5.0.0...v5.0.1) - 2026-12-27
+
+### Dependencies
+- chore(deps): update dependency typescript to v7.1.2 by @renovate[bot] in https://github.com/sota1235/notion-sdk-js-helper/pull/684
+### Others
+- build(deps-dev): bump vite from 8.3.5 to 8.4.4 by @dependabot[bot] in https://github.com/sota1235/notion-sdk-js-helper/pull/676
+
 ## [v5.0.0](https://github.com/sota1235/notion-sdk-js-helper/compare/v4.0.9...v5.0.0) - 2026-12-06
 
 ### Breaking Changes
