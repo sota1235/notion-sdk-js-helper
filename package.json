@@ -1,6 +1,6 @@
 {
   "name": "@sota1235/notion-sdk-js-helper",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "description": "Helper utilities for using @notion/client",
   "type": "module",
   "packageManager": "npm@12.2.3",
